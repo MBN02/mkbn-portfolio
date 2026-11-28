@@ -620,4 +620,23 @@ export const videos: VideoItem[] = [
     thumbnailUrl: 'https://i.ytimg.com/vi/gFB9gD27hZk/hqdefault.jpg',
     featured: false,
   },
+  {
+    id: 'short-opentelemetry-on-openshift-done-right',
+    videoId: 'cV-5g5ga3UM',
+    title: 'OpenTelemetry on OpenShift Done Right #devops #observability #cloudcomputing',
+    cleanTitle: 'OpenTelemetry on OpenShift Done Right',
+    publishedAt: '2026-11-28',
+    category: 'Red Hat OpenShift',
+    format: 'short',
+    duration: '60s Rapid Insight',
+    description:
+      'In this video, we set up zero-code distributed tracing across a multi-language application on Red Hat OpenShift using the OpenTelemetry Operator and Red Hat build of Tempo.',
+    keyTakeaways: [
+      'Red Hat OpenShift architecture & hands-on implementation',
+      'Production-ready patterns from MKBN-Tech',
+    ],
+    youtubeUrl: 'https://www.youtube.com/shorts/cV-5g5ga3UM',
+    thumbnailUrl: 'https://i.ytimg.com/vi/cV-5g5ga3UM/hqdefault.jpg',
+    featured: false,
+  },
 ].map((item) => VideoItemSchema.parse(item));
