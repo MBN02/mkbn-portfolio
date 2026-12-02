@@ -639,4 +639,23 @@ export const videos: VideoItem[] = [
     thumbnailUrl: 'https://i.ytimg.com/vi/cV-5g5ga3UM/hqdefault.jpg',
     featured: false,
   },
+  {
+    id: 'kargo-explained-in-25-mins-kubernetes-gitops-promotion-k',
+    videoId: 'oLxWFH7YObM',
+    title: 'Kargo Explained in 25 Mins: Kubernetes GitOps Promotion (k3d Lab)',
+    cleanTitle: 'Kargo Explained in 25 Mins: Kubernetes GitOps Promotion (k3d Lab)',
+    publishedAt: '2026-12-02',
+    category: 'GitOps & CI/CD',
+    format: 'masterclass',
+    duration: 'Technical Walkthrough',
+    description:
+      'Argo CD is incredible at syncing Kubernetes clusters - until Day 2 hits and you need to safely promote releases from Dev → UAT →',
+    keyTakeaways: [
+      'GitOps & CI/CD architecture & hands-on implementation',
+      'Production-ready patterns from MKBN-Tech',
+    ],
+    youtubeUrl: 'https://www.youtube.com/watch?v=oLxWFH7YObM',
+    thumbnailUrl: 'https://i.ytimg.com/vi/oLxWFH7YObM/hqdefault.jpg',
+    featured: false,
+  },
 ].map((item) => VideoItemSchema.parse(item));
