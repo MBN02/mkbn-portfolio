@@ -658,4 +658,23 @@ export const videos: VideoItem[] = [
     thumbnailUrl: 'https://i.ytimg.com/vi/oLxWFH7YObM/hqdefault.jpg',
     featured: false,
   },
+  {
+    id: 'short-a-complete-gitops-ci-cd-platform-on-openshift',
+    videoId: 'xiFozCKX9tA',
+    title: 'A Complete GitOps CI/CD Platform on OpenShift! #devops #kubernetes #openshift',
+    cleanTitle: 'A Complete GitOps CI/CD Platform on OpenShift',
+    publishedAt: '2026-12-09',
+    category: 'Red Hat OpenShift',
+    format: 'short',
+    duration: '60s Rapid Insight',
+    description:
+      'Build a REAL production grade GitOps + Serverless CI/CD platform on OpenShift - from git push to live deployment in under 3 seconds. No Jenkins. No Docker daemon. No manual kubectl apply.',
+    keyTakeaways: [
+      'Red Hat OpenShift architecture & hands-on implementation',
+      'Production-ready patterns from MKBN-Tech',
+    ],
+    youtubeUrl: 'https://www.youtube.com/shorts/xiFozCKX9tA',
+    thumbnailUrl: 'https://i.ytimg.com/vi/xiFozCKX9tA/hqdefault.jpg',
+    featured: false,
+  },
 ].map((item) => VideoItemSchema.parse(item));
