@@ -677,4 +677,23 @@ export const videos: VideoItem[] = [
     thumbnailUrl: 'https://i.ytimg.com/vi/xiFozCKX9tA/hqdefault.jpg',
     featured: false,
   },
+  {
+    id: 'platform-engineer-to-ai-infra-engineer-the-5-module-kube',
+    videoId: 'erC_1FGSYdQ',
+    title: 'Platform Engineer to AI Infra Engineer — The 5-Module Kubernetes Roadmap (Ep 01)',
+    cleanTitle: 'Platform Engineer to AI Infra Engineer — The 5-Module Kubernetes Roadmap (Ep 01)',
+    publishedAt: '2026-12-14',
+    category: 'Platform Engineering & AI',
+    format: 'masterclass',
+    duration: 'Technical Walkthrough',
+    description:
+      'You already know how to run, observe, and scale Kubernetes in production. This course bridges the exact gap between platform engineering and AI infrastructure - without hype, toy notebooks, or simulated benchmarks.',
+    keyTakeaways: [
+      'Platform Engineering & AI architecture & hands-on implementation',
+      'Production-ready patterns from MKBN-Tech',
+    ],
+    youtubeUrl: 'https://www.youtube.com/watch?v=erC_1FGSYdQ',
+    thumbnailUrl: 'https://i.ytimg.com/vi/erC_1FGSYdQ/hqdefault.jpg',
+    featured: false,
+  },
 ].map((item) => VideoItemSchema.parse(item));
