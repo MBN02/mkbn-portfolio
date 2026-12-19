@@ -696,4 +696,25 @@ export const videos: VideoItem[] = [
     thumbnailUrl: 'https://i.ytimg.com/vi/erC_1FGSYdQ/hqdefault.jpg',
     featured: false,
   },
+  {
+    id: 'llms-explained-for-platform-sre-engineers-prefill-decode',
+    videoId: 'woTRP7n12yY',
+    title:
+      'LLMs Explained for Platform & SRE Engineers Prefill, Decode & Live GPU Telemetry (Ep 02)',
+    cleanTitle:
+      'LLMs Explained for Platform & SRE Engineers Prefill, Decode & Live GPU Telemetry (Ep 02)',
+    publishedAt: '2026-12-19',
+    category: 'Platform Engineering & AI',
+    format: 'masterclass',
+    duration: 'Technical Walkthrough',
+    description:
+      'You do not need ML math to run LLMs in production—you need six runtime mechanics: weights, quantization, tokens, context window, prefill, and decode.',
+    keyTakeaways: [
+      'Platform Engineering & AI architecture & hands-on implementation',
+      'Production-ready patterns from MKBN-Tech',
+    ],
+    youtubeUrl: 'https://www.youtube.com/watch?v=woTRP7n12yY',
+    thumbnailUrl: 'https://i.ytimg.com/vi/woTRP7n12yY/hqdefault.jpg',
+    featured: false,
+  },
 ].map((item) => VideoItemSchema.parse(item));
