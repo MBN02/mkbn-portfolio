@@ -717,4 +717,23 @@ export const videos: VideoItem[] = [
     thumbnailUrl: 'https://i.ytimg.com/vi/woTRP7n12yY/hqdefault.jpg',
     featured: false,
   },
+  {
+    id: 'will-this-llm-fit-on-your-gpu-exact-weights-kv-cache-mat',
+    videoId: 'zeURXVZwRkQ',
+    title: 'Will This LLM Fit on Your GPU Exact Weights + KV Cache Math Verified Live (Ep 03)',
+    cleanTitle: 'Will This LLM Fit on Your GPU Exact Weights + KV Cache Math Verified Live (Ep 03)',
+    publishedAt: '2026-12-21',
+    category: 'Platform Engineering & AI',
+    format: 'masterclass',
+    duration: 'Technical Walkthrough',
+    description:
+      'Sizing a GPU from the model file size on disk breaks in production the moment context length and concurrency increase.',
+    keyTakeaways: [
+      'Platform Engineering & AI architecture & hands-on implementation',
+      'Production-ready patterns from MKBN-Tech',
+    ],
+    youtubeUrl: 'https://www.youtube.com/watch?v=zeURXVZwRkQ',
+    thumbnailUrl: 'https://i.ytimg.com/vi/zeURXVZwRkQ/hqdefault.jpg',
+    featured: false,
+  },
 ].map((item) => VideoItemSchema.parse(item));
