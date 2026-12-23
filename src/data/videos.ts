@@ -736,4 +736,23 @@ export const videos: VideoItem[] = [
     thumbnailUrl: 'https://i.ytimg.com/vi/zeURXVZwRkQ/hqdefault.jpg',
     featured: false,
   },
+  {
+    id: 'kubernetes-1-38-what-can-break-your-upgrade-pre-flight-a',
+    videoId: '_GgzK0hREZI',
+    title: 'Kubernetes 1.38: What Can Break Your Upgrade (Pre-Flight Audit)',
+    cleanTitle: 'Kubernetes 1.38: What Can Break Your Upgrade (Pre-Flight Audit)',
+    publishedAt: '2026-12-23',
+    category: 'Kubernetes',
+    format: 'masterclass',
+    duration: 'Technical Walkthrough',
+    description:
+      'Upgrading a cluster to Kubernetes 1.38 ("The Lotus of the Heart", released Dec 16, 2026)? Run through these real breaking changes before you touch a control-plane node.',
+    keyTakeaways: [
+      'Kubernetes architecture & hands-on implementation',
+      'Production-ready patterns from MKBN-Tech',
+    ],
+    youtubeUrl: 'https://www.youtube.com/watch?v=_GgzK0hREZI',
+    thumbnailUrl: 'https://i.ytimg.com/vi/_GgzK0hREZI/hqdefault.jpg',
+    featured: false,
+  },
 ].map((item) => VideoItemSchema.parse(item));
