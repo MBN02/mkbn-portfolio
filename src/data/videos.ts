@@ -755,4 +755,23 @@ export const videos: VideoItem[] = [
     thumbnailUrl: 'https://i.ytimg.com/vi/_GgzK0hREZI/hqdefault.jpg',
     featured: false,
   },
+  {
+    id: 'your-first-gpu-node-on-kubernetes-nvidia-gpu-operator-de',
+    videoId: '4mePDgDTHUw',
+    title: 'Your First GPU Node on Kubernetes — NVIDIA GPU Operator Deep Dive (Ep 04)',
+    cleanTitle: 'Your First GPU Node on Kubernetes — NVIDIA GPU Operator Deep Dive (Ep 04)',
+    publishedAt: '2026-12-26',
+    category: 'Platform Engineering & AI',
+    format: 'masterclass',
+    duration: 'Technical Walkthrough',
+    description:
+      'Running an LLM locally with ollama serve works on a laptop, but production AI platforms schedule GPUs declaratively on Kubernetes.',
+    keyTakeaways: [
+      'Platform Engineering & AI architecture & hands-on implementation',
+      'Production-ready patterns from MKBN-Tech',
+    ],
+    youtubeUrl: 'https://www.youtube.com/watch?v=4mePDgDTHUw',
+    thumbnailUrl: 'https://i.ytimg.com/vi/4mePDgDTHUw/hqdefault.jpg',
+    featured: false,
+  },
 ].map((item) => VideoItemSchema.parse(item));
