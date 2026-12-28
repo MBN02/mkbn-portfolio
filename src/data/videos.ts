@@ -774,4 +774,23 @@ export const videos: VideoItem[] = [
     thumbnailUrl: 'https://i.ytimg.com/vi/4mePDgDTHUw/hqdefault.jpg',
     featured: false,
   },
+  {
+    id: 'sharing-gpus-on-kubernetes-live-time-slicing-demo-hardwa',
+    videoId: '9VEOei_1YqI',
+    title: 'Sharing GPUs on Kubernetes: Live Time-Slicing Demo, Hardware MIG & DRA (Ep 05)',
+    cleanTitle: 'Sharing GPUs on Kubernetes: Live Time-Slicing Demo, Hardware MIG & DRA (Ep 05)',
+    publishedAt: '2026-12-28',
+    category: 'Kubernetes',
+    format: 'masterclass',
+    duration: 'Technical Walkthrough',
+    description:
+      'At the end of Episode 4, OpsPilot used only 2.2 GB of a 6 GB GPU, yet a second pod sat stuck in Pending with Insufficient nvidia.com/gpu. On cloud GPUs costing $0.53 to $3.67+ per hour, whole-integer GPU scheduling leaves half your budget idle.',
+    keyTakeaways: [
+      'Kubernetes architecture & hands-on implementation',
+      'Production-ready patterns from MKBN-Tech',
+    ],
+    youtubeUrl: 'https://www.youtube.com/watch?v=9VEOei_1YqI',
+    thumbnailUrl: 'https://i.ytimg.com/vi/9VEOei_1YqI/hqdefault.jpg',
+    featured: false,
+  },
 ].map((item) => VideoItemSchema.parse(item));
