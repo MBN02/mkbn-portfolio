@@ -793,4 +793,23 @@ export const videos: VideoItem[] = [
     thumbnailUrl: 'https://i.ytimg.com/vi/9VEOei_1YqI/hqdefault.jpg',
     featured: false,
   },
+  {
+    id: 'short-your-kubernetes-pod-is-running-so-why-is-it-dead',
+    videoId: 'gs6zhS-jXnM',
+    title: 'Your Kubernetes Pod Is Running… So Why Is It Dead? #kubernetes #devops #shorts',
+    cleanTitle: 'Your Kubernetes Pod Is Running… So Why Is It Dead?',
+    publishedAt: '2026-12-30',
+    category: 'Kubernetes',
+    format: 'short',
+    duration: '60s Rapid Insight',
+    description:
+      'A Kubernetes pod with STATUS: Running can still silently drop 100% of traffic if READY is 0/1.',
+    keyTakeaways: [
+      'Kubernetes architecture & hands-on implementation',
+      'Production-ready patterns from MKBN-Tech',
+    ],
+    youtubeUrl: 'https://www.youtube.com/shorts/gs6zhS-jXnM',
+    thumbnailUrl: 'https://i.ytimg.com/vi/gs6zhS-jXnM/hqdefault.jpg',
+    featured: false,
+  },
 ].map((item) => VideoItemSchema.parse(item));
