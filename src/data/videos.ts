@@ -812,4 +812,24 @@ export const videos: VideoItem[] = [
     thumbnailUrl: 'https://i.ytimg.com/vi/gs6zhS-jXnM/hqdefault.jpg',
     featured: false,
   },
+  {
+    id: 'short-stop-putting-passwords-in-kubernetes-yaml-base64-fix',
+    videoId: '3VKXYV34r-M',
+    title:
+      'Stop Putting Passwords in Kubernetes YAML (Base64 Fix) #kubernetes #devops  #platformengineering',
+    cleanTitle: 'Stop Putting Passwords in Kubernetes YAML (Base64 Fix)',
+    publishedAt: '2027-01-01',
+    category: 'Kubernetes',
+    format: 'short',
+    duration: '60s Rapid Insight',
+    description:
+      'Kubernetes Secrets are NOT encrypted by default — base64 is encoding, not encryption.',
+    keyTakeaways: [
+      'Kubernetes architecture & hands-on implementation',
+      'Production-ready patterns from MKBN-Tech',
+    ],
+    youtubeUrl: 'https://www.youtube.com/shorts/3VKXYV34r-M',
+    thumbnailUrl: 'https://i.ytimg.com/vi/3VKXYV34r-M/hqdefault.jpg',
+    featured: false,
+  },
 ].map((item) => VideoItemSchema.parse(item));
